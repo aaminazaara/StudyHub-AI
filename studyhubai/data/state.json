@@ -1,0 +1,29 @@
+{
+  "cards": [],
+  "stats": {
+    "messages": 0,
+    "quizzes_taken": 0,
+    "correct": 0,
+    "pomodoros": 0,
+    "xp": 0
+  },
+  "streak": {
+    "count": 0,
+    "last_active": null
+  },
+  "folders": {
+    "General": {
+      "notes": "",
+      "chats": []
+    }
+  },
+  "active_folder": "General",
+  "notepad": "",
+  "events": [],
+  "goals": [],
+  "bookmarks": [],
+  "messages": [],
+  "document_text": "",
+  "document_name": "",
+  "last_reset": "2026-12-01"
+}
